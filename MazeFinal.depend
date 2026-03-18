@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1764007832 source:c:\study material\daa\project\mazefinal\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1764783004 source:c:\users\bisht\onedrive\desktop\mazefinal - copy\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+

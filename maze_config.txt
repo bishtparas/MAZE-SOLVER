@@ -1,0 +1,8 @@
+maze1.image=C:\Users\bisht\OneDrive\Desktop\MazeFinal - Copy\Mazes\maze1.png
+maze1.edges=C:\Users\bisht\OneDrive\Desktop\MazeFinal - Copy\Mazes\maze1.edges
+maze2.image=C:\Users\bisht\OneDrive\Desktop\MazeFinal - Copy\Mazes\maze2.png
+maze2.edges=C:\Users\bisht\OneDrive\Desktop\MazeFinal - Copy\Mazes\maze2.edges
+maze3.image=C:\Users\bisht\OneDrive\Desktop\MazeFinal - Copy\Mazes\maze3.png
+maze3.edges=C:\Users\bisht\OneDrive\Desktop\MazeFinal - Copy\Mazes\maze3.edges
+maze4.image=
+maze4.edges=maze4.edges
